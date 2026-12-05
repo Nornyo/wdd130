@@ -162,7 +162,7 @@ footer p {
 .adventure figure {
     margin: 0;
     text-align: center;
-    color: var(--accent-color);
+    color: var(--primary-color);
 }
 
 .adventure figure img {
